@@ -2,7 +2,11 @@
 
 Kata kunci: logo asli Solo Harmony, Solo Harmony Furniture, Solo Harmony Renov, Solo Harmony Renovation, Solo Harmony Industries, logo kantor, logo Office, watermark, logo transparan.
 
-Diperiksa pada 12 Oktober 2026. Seluruh file disalin tanpa menggambar ulang atau mengubah piksel. `source-export` adalah berkas ekspor yang ditemukan, bukan klaim master desain editable.
+Diperbarui pada 14 Desember 2026. Seluruh file disalin tanpa menggambar ulang atau mengubah piksel. `source-export` adalah berkas ekspor yang ditemukan, bukan klaim master desain editable.
+
+## Solo Harmony Industries
+
+Untuk profil grup, gunakan logo horizontal [utama](logos/industries/logo-solo-harmony-industries-horizontal.svg) pada latar terang atau [krem](logos/industries/logo-solo-harmony-industries-horizontal-terang.svg) pada latar gelap. Kedua SVG transparan ini sama dengan berkas di [website Industries](https://soloharmonyindustries.com/). Ukurannya mengikuti rasio 601 × 152 dan tidak memerlukan font terpasang. Untuk ikon aplikasi Office, gunakan pilihan Office yang sudah tersedia.
 
 ## Logo dan varian
 
@@ -20,6 +24,8 @@ Diperiksa pada 12 Oktober 2026. Seluruh file disalin tanpa menggambar ulang atau
 | `renovation-circle` | Renovation bulat hijau PNG 150 | 150 x 150 | transparent | [PNG](logos/renovation/logo-solo-harmony-renovation-bulat-hijau-150.png) | [Raw](https://raw.githubusercontent.com/arizaltp-afk/solo-harmony-brand-assets/main/logos/renovation/logo-solo-harmony-renovation-bulat-hijau-150.png) |
 | `renovation-circle-jpg` | Renovation bulat hijau JPG 150 | 150 x 150 | black | [JPEG](logos/renovation/logo-solo-harmony-renovation-bulat-hijau-150.jpg) | [Raw](https://raw.githubusercontent.com/arizaltp-afk/solo-harmony-brand-assets/main/logos/renovation/logo-solo-harmony-renovation-bulat-hijau-150.jpg) |
 | `renovation-white` | Renovation putih pada latar hitam 1583x803 | 1583 x 803 | black | [JPEG](logos/renovation/logo-solo-harmony-renovation-putih-latar-hitam.jpg) | [Raw](https://raw.githubusercontent.com/arizaltp-afk/solo-harmony-brand-assets/main/logos/renovation/logo-solo-harmony-renovation-putih-latar-hitam.jpg) |
+| `industries-horizontal` | Industries horizontal untuk latar terang | 300.5 × 76, viewBox | transparent | [SVG](logos/industries/logo-solo-harmony-industries-horizontal.svg) | [Raw](https://raw.githubusercontent.com/arizaltp-afk/solo-harmony-brand-assets/main/logos/industries/logo-solo-harmony-industries-horizontal.svg) |
+| `industries-horizontal-light` | Industries horizontal untuk latar gelap | 300.5 × 76, viewBox | transparent | [SVG](logos/industries/logo-solo-harmony-industries-horizontal-terang.svg) | [Raw](https://raw.githubusercontent.com/arizaltp-afk/solo-harmony-brand-assets/main/logos/industries/logo-solo-harmony-industries-horizontal-terang.svg) |
 | `industries-circle-2000` | Industries bulat pada kanvas putih 2000 | 2000 x 2000 | white | [PNG](logos/industries/logo-solo-harmony-industries-bulat-2000.png) | [Raw](https://raw.githubusercontent.com/arizaltp-afk/solo-harmony-brand-assets/main/logos/industries/logo-solo-harmony-industries-bulat-2000.png) |
 | `industries-square-1536` | Industries kotak hitam 1536 | 1536 x 1536 | black | [PNG](logos/industries/logo-solo-harmony-industries-kotak-hitam-1536.png) | [Raw](https://raw.githubusercontent.com/arizaltp-afk/solo-harmony-brand-assets/main/logos/industries/logo-solo-harmony-industries-kotak-hitam-1536.png) |
 | `industries-office-1024` | Industries / Office transparan 1024 | 1024 x 1024 | transparent | [PNG](logos/industries/logo-solo-harmony-office-industries-1024.png) | [Raw](https://raw.githubusercontent.com/arizaltp-afk/solo-harmony-brand-assets/main/logos/industries/logo-solo-harmony-office-industries-1024.png) |
@@ -37,6 +43,7 @@ Ikon aplikasi dan simbol favicon disediakan untuk arsip teknis. SVG favicon tida
 | `office-apple-touch-icon` | Ikon Office Apple 180 | 180 x 180 | [PNG](application-icons/office/apple-touch-icon.png) |
 | `furniture-favicon` | Furniture favicon website | 32 x 32 | [SVG](application-icons/furniture/favicon.svg) |
 | `renovation-favicon` | Renovation favicon website | 32 x 32 | [SVG](application-icons/renovation/favicon.svg) |
+| `industries-favicon` | Ikon sayap untuk tab website Industries | 64 × 64, viewBox | [SVG](application-icons/industries/favicon.svg) |
 
 ## Catatan per varian
 
@@ -52,6 +59,8 @@ Ikon aplikasi dan simbol favicon disediakan untuk arsip teknis. SVG favicon tida
 - **renovation-circle**: Resolusi hanya 150x150. File hijau resolusi besar belum ditemukan.
 - **renovation-circle-jpg**: Arsip JPG beresolusi kecil; pilih PNG untuk profil dengan transparansi.
 - **renovation-white**: File JPG memiliki latar hitam permanen; bukan logo transparan. Rekaman Drive dibuat 2023, versi sekarang diperbarui 2026.
+- **industries-horizontal** — Tulisan hijau tua dan aksen emas untuk latar putih atau krem. Huruf berbentuk kurva vektor. Rasio 601 × 152.
+- **industries-horizontal-light** — Tulisan krem dan aksen emas untuk latar gelap. Huruf berbentuk kurva vektor. Rasio 601 × 152.
 - **industries-circle-2000**: Ekspor Canva pemilik, kanvas luar putih permanen.
 - **industries-square-1536**: Ekspor Canva yang sudah tersedia.
 - **industries-office-1024**: Nama file aplikasi menyebut Office, tetapi identitas yang tercetak adalah Solo Harmony Industries.
@@ -62,5 +71,6 @@ Ikon aplikasi dan simbol favicon disediakan untuk arsip teknis. SVG favicon tida
 - **office-apple-touch-icon**: Turunan ikon aplikasi; gunakan katalog logo untuk dokumen, profil, atau promosi.
 - **furniture-favicon**: Simbol rumah sederhana untuk tab browser; bukan master vektor logo merek.
 - **renovation-favicon**: Simbol rumah sederhana untuk tab browser; bukan master vektor logo merek.
+- **industries-favicon** — Gunakan simbol ini untuk tab browser. Untuk profil perusahaan, gunakan logo horizontal.
 
 Data lengkap, SHA-256, transparansi aktual, tautan publik, dan nama sumber ada di [manifest.json](manifest.json).

@@ -43,7 +43,9 @@ adalah snapshot dan tidak otomatis mengikuti pembaruan repo.
 
 ## Memilih dan memasang logo
 
-- Kantor / Office menggunakan identitas **Solo Harmony Industries**.
+- Untuk website dan profil **Solo Harmony Industries**, pilih SVG horizontal [hijau tua dan emas](../logos/industries/logo-solo-harmony-industries-horizontal.svg) di latar terang atau [krem dan emas](../logos/industries/logo-solo-harmony-industries-horizontal-terang.svg) di latar gelap. Keduanya transparan, tidak memerlukan font tambahan, dan memakai rasio 601 × 152.
+- Jika ada kotak latar atau logo terlihat gepeng, unduh SVG asli dari katalog dan kunci proporsinya saat mengatur ukuran.
+- Untuk dokumen aplikasi Office, PNG transparan `industries-office-1024` tetap tersedia.
 - Profil Furniture bulat kuning tersedia paling besar dalam WebP 1080 x 1080.
   Alternatif JPG berukuran 540 x 540 dan PNG transparan berukuran 210 x 210.
 - Watermark Furniture tersedia sebagai PNG transparan 2172 x 724.

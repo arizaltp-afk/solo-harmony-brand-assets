@@ -11,6 +11,8 @@
 
 ## Pilihan cepat
 
+- [Industries horizontal untuk latar terang, SVG transparan](https://raw.githubusercontent.com/arizaltp-afk/solo-harmony-brand-assets/main/logos/industries/logo-solo-harmony-industries-horizontal.svg)
+- [Industries horizontal untuk latar gelap, SVG transparan](https://raw.githubusercontent.com/arizaltp-afk/solo-harmony-brand-assets/main/logos/industries/logo-solo-harmony-industries-horizontal-terang.svg)
 - [office: Industries / Office transparan 1024](https://raw.githubusercontent.com/arizaltp-afk/solo-harmony-brand-assets/main/logos/industries/logo-solo-harmony-office-industries-1024.png)
 - [holding: Industries bulat pada kanvas putih 2000](https://raw.githubusercontent.com/arizaltp-afk/solo-harmony-brand-assets/main/logos/industries/logo-solo-harmony-industries-bulat-2000.png)
 - [furniture_profile: Furniture bulat kuning 1080](https://raw.githubusercontent.com/arizaltp-afk/solo-harmony-brand-assets/main/logos/furniture/logo-solo-harmony-furniture-bulat-kuning-1080.webp)
@@ -22,7 +24,7 @@
 ## Batas penggunaan
 
 - Jika unit belum jelas, tentukan Furniture, Renovation, atau Industries sebelum memilih logo.
-- Logo Office memakai identitas Industries.
+- Untuk profil grup, utamakan logo Industries horizontal sesuai latar. PNG Office dan logo bulat tetap tersedia untuk kebutuhan khusus.
 - Jangan menggambar ulang, mengubah warna, mendistorsi proporsi, atau menyebut favicon sebagai master vektor.
 - Renov putih adalah JPG berlatar hitam, bukan transparan.
 - Gunakan berkas asli melalui raw_url. Jika tidak dapat membuka gambar, sebutkan keterbatasannya.

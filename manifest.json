@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "collection": "Solo Harmony Brand Assets",
-  "verified_on": "2026-10-12",
+  "verified_on": "2026-12-14",
   "repository": "https://github.com/arizaltp-afk/solo-harmony-brand-assets",
   "default_branch": "main",
-  "scope": "Ekspor logo yang ditemukan dalam arsip pemilik dan aset aplikasi, serta ikon aplikasi terkait. Tidak menyatakan seluruh master desain sudah ditemukan.",
+  "scope": "Logo dari arsip pemilik, website, dan aplikasi Solo Harmony beserta ikon aplikasi terkait. Logo horizontal Industries tersedia dalam format vektor SVG.",
   "brands": [
     {
       "id": "furniture",
@@ -34,11 +34,17 @@
         "holding",
         "kantor",
         "office",
-        "hitam kuning"
+        "hitam kuning",
+        "logo horizontal",
+        "hijau tua",
+        "emas",
+        "wordmark"
       ]
     }
   ],
   "selection": {
+    "industries": "industries-horizontal",
+    "industries_on_dark": "industries-horizontal-light",
     "office": "industries-office-1024",
     "holding": "industries-circle-2000",
     "furniture_profile": "furniture-circle-1080",
@@ -48,7 +54,7 @@
     "renovation_white": "renovation-white"
   },
   "limitations": [
-    "Master desain editable AI/CDR/EPS/SVG resmi belum terverifikasi.",
+    "SVG horizontal Industries berisi kurva vektor. Berkas desain asli untuk varian lama belum terverifikasi.",
     "Koneksi Canva memerlukan autentikasi ulang; hanya ekspor yang sudah tersedia yang diarsipkan.",
     "Logo Renov hijau yang ditemukan hanya 150x150.",
     "Public repository tidak otomatis mengaktifkan koneksi GitHub di akun ChatGPT lain."
@@ -380,6 +386,68 @@
       }
     },
     {
+      "id": "industries-horizontal",
+      "brand": "industries",
+      "path": "logos/industries/logo-solo-harmony-industries-horizontal.svg",
+      "label": "Industries horizontal untuk latar terang",
+      "kind": "deployed-asset",
+      "recommended_for": [
+        "website Industries",
+        "profil perusahaan",
+        "proposal",
+        "latar terang"
+      ],
+      "background": "transparent",
+      "note": "Tulisan hijau tua dan aksen emas untuk latar putih atau krem. Huruf berbentuk kurva vektor. Rasio 601 × 152.",
+      "format": "SVG",
+      "mime_type": "image/svg+xml",
+      "width": 300.5,
+      "height": 76,
+      "has_transparency": true,
+      "bytes": 3292,
+      "sha256": "cc09e269542ba9cd162bd249754e7920d8983aba05ff0ef2d0e560aa71dec1e3",
+      "raw_url": "https://raw.githubusercontent.com/arizaltp-afk/solo-harmony-brand-assets/main/logos/industries/logo-solo-harmony-industries-horizontal.svg",
+      "view_url": "https://github.com/arizaltp-afk/solo-harmony-brand-assets/blob/main/logos/industries/logo-solo-harmony-industries-horizontal.svg",
+      "source": {
+        "type": "deployed-asset",
+        "original_filename": "solo-harmony-industries.svg",
+        "byte_preserved": true,
+        "verified_public_url": "https://soloharmonyindustries.com/assets/solo-harmony-industries.svg",
+        "verified_on": "2026-12-14"
+      }
+    },
+    {
+      "id": "industries-horizontal-light",
+      "brand": "industries",
+      "path": "logos/industries/logo-solo-harmony-industries-horizontal-terang.svg",
+      "label": "Industries horizontal untuk latar gelap",
+      "kind": "deployed-asset",
+      "recommended_for": [
+        "website Industries",
+        "profil perusahaan",
+        "proposal",
+        "latar gelap"
+      ],
+      "background": "transparent",
+      "note": "Tulisan krem dan aksen emas untuk latar gelap. Huruf berbentuk kurva vektor. Rasio 601 × 152.",
+      "format": "SVG",
+      "mime_type": "image/svg+xml",
+      "width": 300.5,
+      "height": 76,
+      "has_transparency": true,
+      "bytes": 3292,
+      "sha256": "2c27ad5b3d46c16a0e8717e5583acbe0b38733fb36a9163f62b59612d1fc2d6a",
+      "raw_url": "https://raw.githubusercontent.com/arizaltp-afk/solo-harmony-brand-assets/main/logos/industries/logo-solo-harmony-industries-horizontal-terang.svg",
+      "view_url": "https://github.com/arizaltp-afk/solo-harmony-brand-assets/blob/main/logos/industries/logo-solo-harmony-industries-horizontal-terang.svg",
+      "source": {
+        "type": "deployed-asset",
+        "original_filename": "solo-harmony-industries-terang.svg",
+        "byte_preserved": true,
+        "verified_public_url": "https://soloharmonyindustries.com/assets/solo-harmony-industries-terang.svg",
+        "verified_on": "2026-12-14"
+      }
+    },
+    {
       "id": "industries-circle-2000",
       "brand": "industries",
       "path": "logos/industries/logo-solo-harmony-industries-bulat-2000.png",
@@ -632,6 +700,34 @@
         "type": "interface-symbol",
         "original_filename": "favicon.svg",
         "byte_preserved": true
+      }
+    },
+    {
+      "id": "industries-favicon",
+      "brand": "industries",
+      "path": "application-icons/industries/favicon.svg",
+      "label": "Ikon sayap untuk tab website Industries",
+      "kind": "interface-symbol",
+      "recommended_for": [
+        "favicon Industries"
+      ],
+      "background": "transparent",
+      "note": "Gunakan simbol ini untuk tab browser. Untuk profil perusahaan, gunakan logo horizontal.",
+      "format": "SVG",
+      "mime_type": "image/svg+xml",
+      "width": 64,
+      "height": 64,
+      "has_transparency": true,
+      "bytes": 248,
+      "sha256": "07f8cd68ae67c4c8b607d59aaff9a2dfbe024dc31f473cb3c88fe4329f6cba52",
+      "raw_url": "https://raw.githubusercontent.com/arizaltp-afk/solo-harmony-brand-assets/main/application-icons/industries/favicon.svg",
+      "view_url": "https://github.com/arizaltp-afk/solo-harmony-brand-assets/blob/main/application-icons/industries/favicon.svg",
+      "source": {
+        "type": "interface-symbol",
+        "original_filename": "sayap.svg",
+        "byte_preserved": true,
+        "verified_public_url": "https://soloharmonyindustries.com/assets/sayap.svg",
+        "verified_on": "2026-12-14"
       }
     }
   ]
